@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "828058728",
+    "project_id": "newsapp-8e507",
+    "storage_bucket": "newsapp-8e507.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828058728:android:3fe2af6a30e7fe8498dfdd",
+        "android_client_info": {
+          "package_name": "com.inacap.newsapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "828058728-tj83500mgipecjre0orrmhvmr1s6bie5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8Zjs1IWq0FQfXIXxsSWJsSLFb7w7bv8A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "828058728-tj83500mgipecjre0orrmhvmr1s6bie5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

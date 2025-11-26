@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary">#0B3954</color>
+    <color name="accent">#FF6E40</color>
+    <!-- AGREGA ESTOS COLORES QUE FALTAN -->
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+</resources>
+

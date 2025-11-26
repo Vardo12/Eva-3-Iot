@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:title="Recuperar Contraseña"
+        android:navigationIcon="@android:drawable/ic_media_previous"
+        android:titleTextColor="#FFFFFF"
+        android:background="?attr/colorPrimary"
+        android:layout_width="match_parent"
+        android:layout_height="56dp" />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- ID Correcto: etEmail -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:hint="Correo registrado"
+            android:inputType="textEmailAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- ID Correcto: btnRecover -->
+        <Button
+            android:id="@+id/btnRecover"
+            android:text="Generar nueva contraseña"
+            android:layout_marginTop="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- ID Correcto: tvNewPass -->
+        <TextView
+            android:id="@+id/tvNewPass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textAlignment="center"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:text="" />
+
+    </LinearLayout>
+
+</LinearLayout>

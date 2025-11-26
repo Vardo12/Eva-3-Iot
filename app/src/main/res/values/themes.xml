@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Estilo Base -->
+    <style name="Theme.NewsApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Colores principales -->
+        <item name="colorPrimary">#0B3954</item>
+        <item name="colorPrimaryVariant">#072233</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Quitar ActionBar por defecto -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- ESTE ES EL QUE TE FALTABA: Hereda del estilo base -->
+    <style name="Theme.NewsApp.NoActionBar" parent="Theme.NewsApp">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+</resources>
