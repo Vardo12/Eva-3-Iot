@@ -1,1 +1,9 @@
+/.gradle
+/local.properties
+/.idea
+/build
+/captures
+.externalNativeBuild
+.DS_Store
 *.hprof
+*.log
